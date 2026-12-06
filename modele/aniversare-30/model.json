@@ -1,0 +1,299 @@
+{
+ "ai": null,
+ "nota": "26 nov 2026: Invitație cu baloane aurii (aniversare-30), refacut de la zero: fundal din Codex (generice-2026-11/nou2-30.png), tema modelului vechi Aniversare30; aranjarea aprobata de Cristian pe 26 nov 2026.",
+ "nume_site": "Invitație cu baloane aurii",
+ "fonturi": {
+  "LBI": {
+   "css": "Lobster Two BI RO",
+   "fisier": "LobsterTwo-BoldItalic-RO.ttf"
+  },
+  "LI": {
+   "css": "Lobster Two I RO",
+   "fisier": "LobsterTwo-Italic-RO.ttf"
+  },
+  "MB": {
+   "css": "MontserratB",
+   "fisier": "Montserrat-Bold.ttf",
+   "greutate": 700
+  },
+  "MM": {
+   "css": "MontserratM",
+   "fisier": "Montserrat-Medium.ttf",
+   "greutate": 500
+  }
+ },
+ "fonduri": [
+  {
+   "zona": {
+    "x": 0,
+    "y": 0,
+    "w": 1191,
+    "h": 1684
+   },
+   "orice": true
+  }
+ ],
+ "distanta": 6,
+ "limite": [
+  "titlu",
+  "loc",
+  "adresa_oras"
+ ],
+ "lipite": [
+  [
+   "titlu",
+   "nume"
+  ],
+  [
+   "nume",
+   "varsta"
+  ],
+  [
+   "varsta",
+   "data"
+  ],
+  [
+   "data",
+   "ora"
+  ],
+  [
+   "ora",
+   "loc"
+  ],
+  [
+   "loc",
+   "adresa"
+  ],
+  [
+   "adresa",
+   "conf"
+  ],
+  [
+   "nume",
+   "verb"
+  ],
+  [
+   "verb",
+   "varsta"
+  ],
+  [
+   "titlu_mare",
+   "titlu"
+  ]
+ ],
+ "lipite_px": -6,
+ "campuri": [
+  {
+   "id": "titlu_mare",
+   "tip": "bloc",
+   "text": "Zi de naștere",
+   "font": "LBI",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 265,
+    "y": 327,
+    "w": 660,
+    "h": 135
+   },
+   "max": 120,
+   "mins": [
+    120
+   ],
+   "linii": 1,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "titlu",
+   "tip": "bloc",
+   "text": [
+    "{titlu}",
+    "Hai să petrecem cu"
+   ],
+   "font": "LI",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 226,
+    "y": 575,
+    "w": 739,
+    "h": 70
+   },
+   "max": 60,
+   "mins": [
+    42,
+    34
+   ],
+   "linii": 2,
+   "max2": 40,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "nume",
+   "tip": "bloc",
+   "text": "{nume}",
+   "font": "MB",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 150,
+    "y": 650,
+    "w": 891,
+    "h": 190
+   },
+   "max": 160,
+   "mins": [
+    100,
+    72
+   ],
+   "linii": 2,
+   "max2": 90,
+   "centru_fara_accente": true,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "varsta",
+   "tip": "linie",
+   "font": "MM",
+   "culoare": "#ffffff",
+   "parti": [
+    {
+     "t": "{verb} "
+    },
+    {
+     "t": "{varsta}",
+     "culoare": "#ffffff",
+     "k": 1.5,
+     "font": "MM"
+    },
+    {
+     "t": " {ani}"
+    }
+   ],
+   "y": 943,
+   "cutie": {
+    "x": 180,
+    "y": 850,
+    "w": 831,
+    "h": 120
+   },
+   "max": 84,
+   "min": 56,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "data",
+   "tip": "bloc",
+   "text": "{zi}, {data_nr} {luna}",
+   "font": "MB",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 180,
+    "y": 1000,
+    "w": 831,
+    "h": 85
+   },
+   "max": 72,
+   "mins": [
+    49,
+    40
+   ],
+   "linii": 1,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "ora",
+   "tip": "bloc",
+   "text": "de la ora {ora}",
+   "font": "MB",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 180,
+    "y": 1090,
+    "w": 831,
+    "h": 76
+   },
+   "max": 63,
+   "mins": [
+    45
+   ],
+   "linii": 1,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "loc",
+   "tip": "bloc",
+   "text": "{loc_tot}",
+   "font": "MM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 180,
+    "y": 1210,
+    "w": 831,
+    "h": 90
+   },
+   "max": 67,
+   "mins": [
+    30,
+    28
+   ],
+   "linii": 2,
+   "max2": 52,
+   "centru_fara_accente": true,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "adresa",
+   "tip": "bloc",
+   "text": [
+    "{adresa}, {oras}",
+    "{adresa}"
+   ],
+   "font": "MM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 180,
+    "y": 1308,
+    "w": 831,
+    "h": 78
+   },
+   "max": 52,
+   "mins": [
+    24,
+    22
+   ],
+   "linii": 2,
+   "max2": 38,
+   "centru_fara_accente": true,
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  },
+  {
+   "id": "conf",
+   "tip": "bloc",
+   "text": "Confirmări: {tel}",
+   "font": "MM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 180,
+    "y": 1440,
+    "w": 831,
+    "h": 78
+   },
+   "max": 58,
+   "mins": [
+    28
+   ],
+   "linii": 1,
+   "doar_daca": "tel",
+   "filtru": "drop-shadow(0 2px 3px rgba(0,0,0,.45))"
+  }
+ ],
+ "istoric": [
+  {
+   "data": "2026-11-27",
+   "ce": "aranjarea v2: text mai mare, data si ora pe 2 randuri, numele pe curba panglicii"
+  }
+ ],
+ "limite_caractere": {
+  "titlu": 52,
+  "loc": 80,
+  "adresa_oras": 90
+ }
+}

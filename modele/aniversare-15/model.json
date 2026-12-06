@@ -1,0 +1,336 @@
+{
+ "ai": "./local de nastere/Aniversare15/Aniversare15.ai",
+ "nota": "Setul 4 lotul 3, 12 oct 2026: Clasic cu leul, din Aniversare15.ai (tema Clasice). Cifra „3” de pe brioșă era desen (grupul 453, scos) și devine text, cu vârsta copilului. Numele pe arcul panglicii. Fonturile originale: Amatic SC, Amatic Bold, Handlee. Rândul „Dimineața” de sub oră nu se păstrează (nu se poate deduce corect pentru orice oră); am adăugat confirmarea jos.",
+ "campuri": [
+  {
+   "id": "titlu",
+   "tip": "bloc",
+   "text": [
+    "{titlu|upper}",
+    "HAI SĂ PETRECEM ÎMPREUNĂ"
+   ],
+   "font": "As",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 240,
+    "y": 72,
+    "w": 710,
+    "h": 106
+   },
+   "max": 62,
+   "mins": [
+    40
+   ],
+   "linii": 1
+  },
+  {
+   "id": "cifra",
+   "tip": "bloc",
+   "text": "{varsta}",
+   "font": "Cw",
+   "culoare": "#e52b2b",
+   "atribute": {
+    "stroke": "#ffffff",
+    "stroke-width": 8,
+    "paint-order": "stroke",
+    "stroke-linejoin": "round"
+   },
+   "filtru": "drop-shadow(2px 3px 0 #9b1b1b)",
+   "cutie": {
+    "x": 735,
+    "y": 668,
+    "w": 130,
+    "h": 132
+   },
+   "max": 130,
+   "mins": [
+    74
+   ],
+   "linii": 1
+  },
+  {
+   "id": "nume",
+   "tip": "linie",
+   "text": "{nume}",
+   "font": "Hd",
+   "culoare": "#ffffff",
+   "arc": {
+    "p0": [
+     380,
+     1060
+    ],
+    "c": [
+     560,
+     1030
+    ],
+    "p1": [
+     830,
+     1110
+    ],
+    "mijloc_banda": true,
+    "banda": 110,
+    "margine": 10
+   },
+   "cutie": {
+    "x": 355,
+    "y": 975,
+    "w": 510,
+    "h": 200
+   },
+   "max": 84,
+   "min": 44,
+   "margine_w": 30,
+   "fara_cutie": true
+  },
+  {
+   "id": "varsta",
+   "tip": "bloc",
+   "text": "{varsta} {ani|upper}",
+   "font": "Ab",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 300,
+    "y": 1180,
+    "w": 590,
+    "h": 145
+   },
+   "max": 118,
+   "mins": [
+    80
+   ],
+   "linii": 1
+  },
+  {
+   "id": "luna",
+   "tip": "bloc",
+   "text": "{luna}",
+   "font": "Hd",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 60,
+    "y": 1330,
+    "w": 240,
+    "h": 76
+   },
+   "max": 53,
+   "mins": [
+    32
+   ],
+   "linii": 1
+  },
+  {
+   "id": "data_nr",
+   "tip": "bloc",
+   "text": "{data_nr}",
+   "font": "Hd",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 60,
+    "y": 1368,
+    "w": 240,
+    "h": 186
+   },
+   "max": 142,
+   "mins": [
+    110
+   ],
+   "linii": 1
+  },
+  {
+   "id": "zi",
+   "tip": "bloc",
+   "text": "{zi|upper}",
+   "font": "Ab",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 55,
+    "y": 1502,
+    "w": 250,
+    "h": 70
+   },
+   "max": 53,
+   "mins": [
+    40
+   ],
+   "linii": 1
+  },
+  {
+   "id": "loc",
+   "tip": "bloc",
+   "text": "{loc_tot}",
+   "font": "Ab",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 325,
+    "y": 1340,
+    "w": 530,
+    "h": 74
+   },
+   "max": 53,
+   "mins": [
+    42,
+    34
+   ],
+   "linii": 2,
+   "max2": 36
+  },
+  {
+   "id": "adresa",
+   "tip": "bloc",
+   "text": "{adresa}",
+   "font": "Ab",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 325,
+    "y": 1412,
+    "w": 530,
+    "h": 64
+   },
+   "max": 53,
+   "mins": [
+    38
+   ],
+   "linii": 1
+  },
+  {
+   "id": "oras",
+   "tip": "bloc",
+   "text": "{oras}",
+   "font": "Ab",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 325,
+    "y": 1472,
+    "w": 530,
+    "h": 64
+   },
+   "max": 53,
+   "mins": [
+    38
+   ],
+   "linii": 1
+  },
+  {
+   "id": "eticheta",
+   "tip": "bloc",
+   "text": "De la",
+   "font": "Hd",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 880,
+    "y": 1330,
+    "w": 250,
+    "h": 76
+   },
+   "max": 53,
+   "mins": [
+    53
+   ],
+   "linii": 1
+  },
+  {
+   "id": "ora",
+   "tip": "bloc",
+   "text": "{ora_s}",
+   "font": "Hd",
+   "culoare": "#1e1e0f",
+   "cutie": {
+    "x": 876,
+    "y": 1368,
+    "w": 260,
+    "h": 186
+   },
+   "max": 142,
+   "mins": [
+    72
+   ],
+   "linii": 1
+  },
+  {
+   "id": "conf",
+   "tip": "bloc",
+   "text": "Confirmați la {tel}",
+   "font": "Ab",
+   "culoare": "#1e1e0f",
+   "doar_daca": "tel",
+   "cutie": {
+    "x": 150,
+    "y": 1580,
+    "w": 890,
+    "h": 74
+   },
+   "max": 56,
+   "mins": [
+    40
+   ],
+   "linii": 1
+  }
+ ],
+ "vectorcraft": "0.9.0",
+ "scoate_ids": [
+  453
+ ],
+ "fonturi": {
+  "As": {
+   "css": "Amatic SC",
+   "fisier": "AmaticSC-Regular_1.ttf"
+  },
+  "Ab": {
+   "css": "Amatic B",
+   "fisier": "Amatic-Bold.ttf"
+  },
+  "Hd": {
+   "css": "Handlee RO",
+   "fisier": "handlee-regular-RO.ttf"
+  },
+  "Cw": {
+   "css": "Chewy RO",
+   "fisier": "Chewy-Regular-RO.ttf"
+  }
+ },
+ "fonduri": [
+  {
+   "zona": {
+    "x": 0,
+    "y": 0,
+    "w": 1191,
+    "h": 1684
+   },
+   "orice": true
+  }
+ ],
+ "distanta": 6,
+ "limite": [
+  "titlu",
+  "loc",
+  "adresa"
+ ],
+ "lipite": [
+  [
+   "luna",
+   "data_nr"
+  ],
+  [
+   "data_nr",
+   "zi"
+  ],
+  [
+   "eticheta",
+   "ora"
+  ],
+  [
+   "loc",
+   "adresa"
+  ],
+  [
+   "adresa",
+   "oras"
+  ]
+ ],
+ "lipite_px": -8,
+ "limite_caractere": {
+  "titlu": 58,
+  "loc": 61,
+  "adresa": 52
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "ai": null,
+ "nota": "26 nov 2026: Invitație cu tort pe tablă (aniversare-7), refacut de la zero: fundal din Codex (generice-2026-11/nou2-7.png), tema modelului vechi Aniversare7; aranjarea aprobata de Cristian pe 26 nov 2026.",
+ "nume_site": "Invitație cu tort pe tablă",
+ "fonturi": {
+  "AM": {
+   "css": "Amatic SC B",
+   "fisier": "AmaticSC-Bold.ttf"
+  }
+ },
+ "fonduri": [
+  {
+   "zona": {
+    "x": 0,
+    "y": 0,
+    "w": 1191,
+    "h": 1684
+   },
+   "orice": true
+  }
+ ],
+ "distanta": 6,
+ "limite": [
+  "loc",
+  "adresa_oras"
+ ],
+ "lipite": [
+  [
+   "titlu",
+   "nume"
+  ],
+  [
+   "nume",
+   "varsta"
+  ],
+  [
+   "varsta",
+   "data"
+  ],
+  [
+   "data",
+   "ora"
+  ],
+  [
+   "ora",
+   "loc"
+  ],
+  [
+   "loc",
+   "adresa"
+  ],
+  [
+   "adresa",
+   "conf"
+  ],
+  [
+   "nume",
+   "verb"
+  ],
+  [
+   "verb",
+   "varsta"
+  ],
+  [
+   "titlu_mare",
+   "titlu"
+  ]
+ ],
+ "lipite_px": -6,
+ "campuri": [
+  {
+   "id": "nume",
+   "tip": "linie",
+   "text": "{nume}",
+   "font": "AM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 300,
+    "y": 315,
+    "w": 590,
+    "h": 135
+   },
+   "max": 120,
+   "min": 60,
+   "margine_w": 0,
+   "arc": {
+    "p0": [
+     300,
+     376
+    ],
+    "c": [
+     595,
+     392
+    ],
+    "p1": [
+     890,
+     376
+    ],
+    "mijloc_banda": true,
+    "cap": 0.75,
+    "banda": 120,
+    "margine": 6
+   }
+  },
+  {
+   "id": "verb",
+   "tip": "bloc",
+   "text": "{verb}",
+   "font": "AM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 214,
+    "y": 480,
+    "w": 762,
+    "h": 90
+   },
+   "max": 84,
+   "mins": [
+    62
+   ],
+   "linii": 1
+  },
+  {
+   "id": "varsta",
+   "tip": "bloc",
+   "text": "{varsta} {ani}",
+   "font": "AM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 203,
+    "y": 560,
+    "w": 785,
+    "h": 220
+   },
+   "max": 230,
+   "mins": [
+    150
+   ],
+   "linii": 1
+  },
+  {
+   "id": "data",
+   "tip": "bloc",
+   "text": "{zi}, {data_nr} {luna}",
+   "font": "AM",
+   "culoare": "#9ff0cf",
+   "cutie": {
+    "x": 226,
+    "y": 820,
+    "w": 740,
+    "h": 95
+   },
+   "max": 80,
+   "mins": [
+    55,
+    45
+   ],
+   "linii": 1
+  },
+  {
+   "id": "ora",
+   "tip": "bloc",
+   "text": "de la ora {ora}",
+   "font": "AM",
+   "culoare": "#9ff0cf",
+   "cutie": {
+    "x": 226,
+    "y": 920,
+    "w": 740,
+    "h": 85
+   },
+   "max": 70,
+   "mins": [
+    50
+   ],
+   "linii": 1
+  },
+  {
+   "id": "loc",
+   "tip": "bloc",
+   "text": "{loc_tot}",
+   "font": "AM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 226,
+    "y": 1119,
+    "w": 740,
+    "h": 100
+   },
+   "max": 75,
+   "mins": [
+    30,
+    28
+   ],
+   "linii": 2,
+   "max2": 58,
+   "centru_fara_accente": true
+  },
+  {
+   "id": "adresa",
+   "tip": "bloc",
+   "text": [
+    "{adresa}, {oras}",
+    "{adresa}"
+   ],
+   "font": "AM",
+   "culoare": "#ffffff",
+   "cutie": {
+    "x": 226,
+    "y": 1229,
+    "w": 740,
+    "h": 88
+   },
+   "max": 58,
+   "mins": [
+    24,
+    22
+   ],
+   "linii": 2,
+   "max2": 42,
+   "centru_fara_accente": true
+  },
+  {
+   "id": "conf",
+   "tip": "bloc",
+   "text": "Confirmări: {tel}",
+   "font": "AM",
+   "culoare": "#9ff0cf",
+   "cutie": {
+    "x": 226,
+    "y": 1440,
+    "w": 740,
+    "h": 88
+   },
+   "max": 65,
+   "mins": [
+    28
+   ],
+   "linii": 1,
+   "doar_daca": "tel"
+  }
+ ],
+ "istoric": [
+  {
+   "data": "2026-11-27",
+   "ce": "aranjarea v2: text mai mare, data si ora pe 2 randuri, numele pe curba panglicii"
+  }
+ ],
+ "limite_caractere": {
+  "loc": 80,
+  "adresa_oras": 90
+ }
+}

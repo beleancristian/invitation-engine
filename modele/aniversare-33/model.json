@@ -1,0 +1,263 @@
+{
+ "ai": null,
+ "nota": "26 nov 2026: Invitație albastră cu panglică (aniversare-33), refacut de la zero: fundal din Codex (generice-2026-11/nou2-33.png), tema modelului vechi Aniversare33; aranjarea aprobata de Cristian pe 26 nov 2026.",
+ "nume_site": "Invitație albastră cu panglică",
+ "fonturi": {
+  "BE": {
+   "css": "Bebas Neue B",
+   "fisier": "BebasNeue Bold.ttf"
+  },
+  "MS": {
+   "css": "MontserratSB",
+   "fisier": "Montserrat-SemiBold.ttf",
+   "greutate": 600
+  },
+  "MM": {
+   "css": "MontserratM",
+   "fisier": "Montserrat-Medium.ttf",
+   "greutate": 500
+  }
+ },
+ "fonduri": [
+  {
+   "zona": {
+    "x": 0,
+    "y": 0,
+    "w": 1191,
+    "h": 1684
+   },
+   "orice": true
+  }
+ ],
+ "distanta": 6,
+ "limite": [
+  "loc",
+  "adresa_oras"
+ ],
+ "lipite": [
+  [
+   "titlu",
+   "nume"
+  ],
+  [
+   "nume",
+   "varsta"
+  ],
+  [
+   "varsta",
+   "data"
+  ],
+  [
+   "data",
+   "ora"
+  ],
+  [
+   "ora",
+   "loc"
+  ],
+  [
+   "loc",
+   "adresa"
+  ],
+  [
+   "adresa",
+   "conf"
+  ],
+  [
+   "nume",
+   "verb"
+  ],
+  [
+   "verb",
+   "varsta"
+  ],
+  [
+   "titlu_mare",
+   "titlu"
+  ]
+ ],
+ "lipite_px": -6,
+ "campuri": [
+  {
+   "id": "nume",
+   "tip": "linie",
+   "text": "{nume|upper}",
+   "font": "BE",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 240,
+    "y": 140,
+    "w": 710,
+    "h": 190
+   },
+   "max": 130,
+   "min": 60,
+   "margine_w": 0,
+   "arc": {
+    "p0": [
+     240,
+     242
+    ],
+    "c": [
+     595,
+     198
+    ],
+    "p1": [
+     950,
+     242
+    ],
+    "mijloc_banda": true,
+    "cap": 0.7,
+    "banda": 170,
+    "margine": 6
+   }
+  },
+  {
+   "id": "verb",
+   "tip": "bloc",
+   "text": "{verb}",
+   "font": "MM",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 226,
+    "y": 355,
+    "w": 739,
+    "h": 86
+   },
+   "max": 70,
+   "mins": [
+    50
+   ],
+   "linii": 1
+  },
+  {
+   "id": "varsta",
+   "tip": "bloc",
+   "text": "{varsta} {ani|upper}",
+   "font": "BE",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 226,
+    "y": 440,
+    "w": 739,
+    "h": 250
+   },
+   "max": 260,
+   "mins": [
+    160
+   ],
+   "linii": 1
+  },
+  {
+   "id": "data",
+   "tip": "bloc",
+   "text": "{zi}, {data_nr} {luna}",
+   "font": "MS",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 248,
+    "y": 760,
+    "w": 695,
+    "h": 85
+   },
+   "max": 72,
+   "mins": [
+    49,
+    40
+   ],
+   "linii": 1
+  },
+  {
+   "id": "ora",
+   "tip": "bloc",
+   "text": "de la ora {ora}",
+   "font": "MS",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 248,
+    "y": 850,
+    "w": 695,
+    "h": 76
+   },
+   "max": 63,
+   "mins": [
+    45
+   ],
+   "linii": 1
+  },
+  {
+   "id": "loc",
+   "tip": "bloc",
+   "text": "{loc_tot}",
+   "font": "MM",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 248,
+    "y": 1055,
+    "w": 695,
+    "h": 90
+   },
+   "max": 67,
+   "mins": [
+    30,
+    28
+   ],
+   "linii": 2,
+   "max2": 52,
+   "centru_fara_accente": true
+  },
+  {
+   "id": "adresa",
+   "tip": "bloc",
+   "text": [
+    "{adresa}, {oras}",
+    "{adresa}"
+   ],
+   "font": "MM",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 248,
+    "y": 1153,
+    "w": 695,
+    "h": 78
+   },
+   "max": 52,
+   "mins": [
+    24,
+    22
+   ],
+   "linii": 2,
+   "max2": 38,
+   "centru_fara_accente": true
+  },
+  {
+   "id": "conf",
+   "tip": "bloc",
+   "text": "Confirmări: {tel}",
+   "font": "MM",
+   "culoare": "#172957",
+   "cutie": {
+    "x": 248,
+    "y": 1370,
+    "w": 695,
+    "h": 78
+   },
+   "max": 58,
+   "mins": [
+    28
+   ],
+   "linii": 1,
+   "doar_daca": "tel"
+  }
+ ],
+ "istoric": [
+  {
+   "data": "2026-11-27",
+   "ce": "aranjarea v2: text mai mare, data si ora pe 2 randuri, numele pe curba panglicii"
+  }
+ ],
+ "limite_caractere": {
+  "loc": 80,
+  "adresa_oras": 90
+ }
+}

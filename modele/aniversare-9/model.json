@@ -1,0 +1,232 @@
+{
+ "ai": "./local de nastere/Aniversare9/Aniversare9.ai",
+ "nota": "Setul 4 lotul 3, 12 oct 2026: Clasic cu fetița cu coroniță, din Aniversare9.ai (tema Clasice). Elsie și Elsie Swash Caps lipsesc de pe PC: numele și vârsta în Cinzel (serif clasic, cu diacritice). Restul în Caviar Dreams, originalul. Textul are voie doar pe albul ramei și pe banda aurie (coroana fetiței e verificată).",
+ "campuri": [
+  {
+   "id": "titlu",
+   "tip": "bloc",
+   "text": [
+    "{titlu|upper}",
+    "SUNTEȚI INVITAȚI LA ANIVERSARE"
+   ],
+   "font": "Cv",
+   "culoare": "#262222",
+   "cutie": {
+    "x": 170,
+    "y": 200,
+    "w": 850,
+    "h": 74
+   },
+   "max": 42,
+   "mins": [
+    34,
+    26
+   ],
+   "linii": 2,
+   "max2": 30
+  },
+  {
+   "id": "nume",
+   "tip": "bloc",
+   "text": "{nume|upper}",
+   "font": "Cs",
+   "culoare": "#7f6438",
+   "cutie": {
+    "x": 170,
+    "y": 288,
+    "w": 850,
+    "h": 118
+   },
+   "max": 104,
+   "mins": [
+    64,
+    44
+   ],
+   "linii": 2,
+   "max2": 50
+  },
+  {
+   "id": "verb",
+   "tip": "bloc",
+   "text": "{verb|upper}",
+   "font": "Cv",
+   "culoare": "#262222",
+   "cutie": {
+    "x": 300,
+    "y": 418,
+    "w": 590,
+    "h": 58
+   },
+   "max": 42,
+   "mins": [
+    36
+   ],
+   "linii": 1
+  },
+  {
+   "id": "varsta",
+   "tip": "bloc",
+   "text": "{varsta} {ani}",
+   "font": "Cr",
+   "culoare": "#eb658b",
+   "cutie": {
+    "x": 170,
+    "y": 466,
+    "w": 850,
+    "h": 232
+   },
+   "max": 216,
+   "mins": [
+    140
+   ],
+   "linii": 1
+  },
+  {
+   "id": "data",
+   "tip": "bloc",
+   "text": "{zi|upper}, {data_nr} {luna|upper} DE LA ORA {ora}",
+   "font": "Cv",
+   "culoare": "#262222",
+   "cutie": {
+    "x": 150,
+    "y": 700,
+    "w": 890,
+    "h": 42
+   },
+   "max": 32,
+   "mins": [
+    24
+   ],
+   "linii": 1
+  },
+  {
+   "id": "loc",
+   "tip": "bloc",
+   "text": "{loc_tot|upper}",
+   "font": "Cv",
+   "culoare": "#262222",
+   "cutie": {
+    "x": 150,
+    "y": 740,
+    "w": 890,
+    "h": 42
+   },
+   "max": 32,
+   "mins": [
+    24
+   ],
+   "linii": 1
+  },
+  {
+   "id": "adresa",
+   "tip": "bloc",
+   "text": [
+    "{adresa|upper}, {oras|upper}",
+    "{adresa|upper}"
+   ],
+   "font": "Cv",
+   "culoare": "#262222",
+   "cutie": {
+    "x": 150,
+    "y": 780,
+    "w": 890,
+    "h": 42
+   },
+   "max": 32,
+   "mins": [
+    24
+   ],
+   "linii": 1
+  },
+  {
+   "id": "conf",
+   "tip": "bloc",
+   "text": "CONFIRMAȚI LA {tel|upper}",
+   "font": "Cv",
+   "culoare": "#262222",
+   "doar_daca": "tel",
+   "cutie": {
+    "x": 150,
+    "y": 818,
+    "w": 890,
+    "h": 38
+   },
+   "max": 30,
+   "mins": [
+    24
+   ],
+   "linii": 1
+  }
+ ],
+ "fonturi": {
+  "Cv": {
+   "css": "Caviar Dreams RO",
+   "fisier": "CaviarDreams-RO.ttf"
+  },
+  "Cs": {
+   "css": "CinzelSB",
+   "fisier": "Cinzel-SemiBold.ttf",
+   "greutate": 600
+  },
+  "Cr": {
+   "css": "CinzelR",
+   "fisier": "Cinzel-Regular.ttf"
+  }
+ },
+ "fonduri": [
+  {
+   "lum_min": 232
+  },
+  {
+   "zona": {
+    "x": 140,
+    "y": 278,
+    "w": 910,
+    "h": 136
+   },
+   "orice": true
+  }
+ ],
+ "distanta": 6,
+ "limite": [
+  "titlu",
+  "loc",
+  "adresa_oras"
+ ],
+ "lipite": [
+  [
+   "titlu",
+   "nume"
+  ],
+  [
+   "nume",
+   "verb"
+  ],
+  [
+   "verb",
+   "varsta"
+  ],
+  [
+   "varsta",
+   "data"
+  ],
+  [
+   "data",
+   "loc"
+  ],
+  [
+   "loc",
+   "adresa"
+  ],
+  [
+   "adresa",
+   "conf"
+  ]
+ ],
+ "lipite_px": -6,
+ "limite_caractere": {
+  "titlu": 112,
+  "loc": 61,
+  "adresa_oras": 61
+ }
+}

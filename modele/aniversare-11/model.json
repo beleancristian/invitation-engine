@@ -1,0 +1,267 @@
+{
+ "ai": "./local de nastere/Aniversare11/Aniversare11.ai",
+ "nota": "Setul 4, 12 oct 2026: Clasic cu tort 11, din Aniversare11.ai (tema Clasice, cu tort). Fonturile originale: Bebas Neue Bold, Glacial Indifference RO; cifra varstei in Lobster Two Bold Italic RO, cu umbra deschisa (ca in desen). „PARTY” de pe panglica roz ramane fix.",
+ "fonturi": {
+  "Bb": {
+   "css": "Bebas Neue B",
+   "fisier": "BebasNeue Bold.ttf"
+  },
+  "Gl": {
+   "css": "Glacial Indifference RO",
+   "fisier": "GlacialIndifference-Regular-RO.ttf"
+  },
+  "Lb": {
+   "css": "Lobster Two BI RO",
+   "fisier": "LobsterTwo-BoldItalic-RO.ttf"
+  }
+ },
+ "fonduri": [
+  {
+   "zona": {
+    "x": 0,
+    "y": 0,
+    "w": 1191,
+    "h": 1684
+   },
+   "orice": true
+  }
+ ],
+ "distanta": 4,
+ "limite": [
+  "titlu",
+  "loc",
+  "adresa_oras"
+ ],
+ "lipite": [
+  [
+   "nume",
+   "varsta"
+  ],
+  [
+   "zi",
+   "data"
+  ],
+  [
+   "data",
+   "ora"
+  ],
+  [
+   "loc",
+   "adresa"
+  ],
+  [
+   "adresa",
+   "conf"
+  ]
+ ],
+ "lipite_px": -8,
+ "campuri": [
+  {
+   "id": "titlu",
+   "tip": "bloc",
+   "text": [
+    "{titlu|upper}",
+    "INVITAȚIE LA PETRECERE"
+   ],
+   "font": "Bb",
+   "culoare": "#1d82ab",
+   "cutie": {
+    "x": 170,
+    "y": 40,
+    "w": 850,
+    "h": 92
+   },
+   "max": 63,
+   "mins": [
+    42
+   ],
+   "linii": 1
+  },
+  {
+   "id": "nume",
+   "tip": "bloc",
+   "text": "{nume|upper}",
+   "font": "Bb",
+   "culoare": "#1d82ab",
+   "cutie": {
+    "x": 170,
+    "y": 255,
+    "w": 850,
+    "h": 100
+   },
+   "max": 76,
+   "mins": [
+    52,
+    40
+   ],
+   "linii": 2,
+   "max2": 42
+  },
+  {
+   "id": "varsta",
+   "tip": "bloc",
+   "text": "{varsta}",
+   "font": "Lb",
+   "culoare": "#1d82ab",
+   "filtru": "drop-shadow(15px 13px 0 #d4e0df)",
+   "cutie": {
+    "x": 380,
+    "y": 340,
+    "w": 430,
+    "h": 360
+   },
+   "max": 388,
+   "mins": [
+    250
+   ],
+   "linii": 1
+  },
+  {
+   "id": "party",
+   "tip": "bloc",
+   "text": "PARTY",
+   "font": "Bb",
+   "culoare": "#fbfcfb",
+   "cutie": {
+    "x": 470,
+    "y": 670,
+    "w": 250,
+    "h": 76
+   },
+   "max": 63,
+   "mins": [
+    63
+   ],
+   "linii": 1
+  },
+  {
+   "id": "zi",
+   "tip": "bloc",
+   "text": "{zi|upper}",
+   "font": "Gl",
+   "culoare": "#fbfcfb",
+   "aliniere": "end",
+   "cutie": {
+    "x": 80,
+    "y": 1365,
+    "w": 370,
+    "h": 76
+   },
+   "max": 57,
+   "mins": [
+    40
+   ],
+   "linii": 1
+  },
+  {
+   "id": "data",
+   "tip": "bloc",
+   "text": "{data_nr} {luna|upper}",
+   "font": "Gl",
+   "culoare": "#fbfcfb",
+   "aliniere": "end",
+   "cutie": {
+    "x": 80,
+    "y": 1435,
+    "w": 370,
+    "h": 76
+   },
+   "max": 57,
+   "mins": [
+    36
+   ],
+   "linii": 1
+  },
+  {
+   "id": "ora",
+   "tip": "bloc",
+   "text": "de la {ora}",
+   "font": "Gl",
+   "culoare": "#fbfcfb",
+   "aliniere": "end",
+   "cutie": {
+    "x": 80,
+    "y": 1505,
+    "w": 370,
+    "h": 76
+   },
+   "max": 57,
+   "mins": [
+    40
+   ],
+   "linii": 1
+  },
+  {
+   "id": "loc",
+   "tip": "bloc",
+   "text": "{loc_tot|upper}",
+   "font": "Gl",
+   "culoare": "#fbfcfb",
+   "aliniere": "start",
+   "cutie": {
+    "x": 562,
+    "y": 1372,
+    "w": 560,
+    "h": 54
+   },
+   "max": 35,
+   "mins": [
+    28,
+    24
+   ],
+   "linii": 2,
+   "max2": 26
+  },
+  {
+   "id": "adresa",
+   "tip": "bloc",
+   "text": [
+    "{adresa}, {oras}",
+    "{adresa}"
+   ],
+   "font": "Gl",
+   "culoare": "#fbfcfb",
+   "aliniere": "start",
+   "cutie": {
+    "x": 562,
+    "y": 1420,
+    "w": 560,
+    "h": 56
+   },
+   "max": 35,
+   "mins": [
+    28,
+    24
+   ],
+   "linii": 2,
+   "max2": 26
+  },
+  {
+   "id": "conf",
+   "tip": "bloc",
+   "text": "Confirmați la {tel}",
+   "font": "Gl",
+   "culoare": "#fbfcfb",
+   "aliniere": "start",
+   "doar_daca": "tel",
+   "cutie": {
+    "x": 562,
+    "y": 1484,
+    "w": 560,
+    "h": 90
+   },
+   "max": 35,
+   "mins": [
+    28,
+    24
+   ],
+   "linii": 2,
+   "max2": 28
+  }
+ ],
+ "limite_caractere": {
+  "titlu": 52,
+  "loc": 71,
+  "adresa_oras": 103
+ }
+}
